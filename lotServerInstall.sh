@@ -6,7 +6,7 @@
 # 归档日期: 2026-07-29
 # ==============================================
 
-SELF_HOST="http://103.151.229.41:8080/lotServer"
+SELF_HOST="https://raw.githubusercontent.com/xu5343/lotServer_bak/main"
 
 function Welcome()
 {
