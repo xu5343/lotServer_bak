@@ -4,7 +4,7 @@
 需要匹配内核（不支持太新的内核）
 一键安装命令
 ~~~
-wget --no-check-certificate -qO- http://103.151.229.41:8080/lotServer/lotServerInstall.sh | bash -s install
+wget --no-check-certificate -qO- https://raw.githubusercontent.com/xu5343/lotServer_bak/main/lotServerInstall.sh | bash -s install
 ~~~
 脚本会自动检测系统内核，匹配对应的 acce 模块，生成 License，全程无需手动干预。
 
@@ -23,7 +23,7 @@ wget --no-check-certificate -qO- http://103.151.229.41:8080/lotServer/lotServerI
 
 ### 卸载
 ~~~
-wget --no-check-certificate -qO- http://103.151.229.41:8080/lotServer/lotServerInstall.sh | bash -s uninstall
+wget --no-check-certificate -qO- https://raw.githubusercontent.com/xu5343/lotServer_bak/main/lotServerInstall.sh | bash -s uninstall
 ~~~
 ### 说明
 此安装脚本已全部自托管至国内服务器（103.151.229.41:8080），包含 1333 个内核模块文件（约 1.2GB），即使 GitHub 源站关闭也可正常安装。仅在 License 生成时需要连接 bbs.itzmx.com。
